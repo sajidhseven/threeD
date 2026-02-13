@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: #050505;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  /* Adding a nice font default */
+}
